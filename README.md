@@ -17,7 +17,7 @@
 
 <img src="docs/hero.jpg" alt="RideOverlay: Übersichtsleiste, Gruppen, Werteraster, Segmente, Kategorie-Wächter, Leistungstacho und Karte" width="100%">
 
-<sub>Beispielhafte Anordnung der Vorlage „Punkterennen“ – der Hintergrund ist gezeichnet, keine Spielgrafik.</sub>
+<sub>Beispielhafte Anordnung der Vorlage „Punkterennen“ mit Karte – der Hintergrund ist gezeichnet, das Kartenbild in der Karte stammt von Zwift.</sub>
 
 </div>
 
